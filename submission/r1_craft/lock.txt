@@ -1,0 +1,9 @@
+round: r1_craft
+slice: B3-dense
+sha256: 812edd43ff8b59105070f156fcfa1e9a66eb499305136c6d9b508623b5f5aa03
+code: 812E-DD43
+locked_at: 2026-09-29T19:04:01+07:00
+shapes: box=16, polygon=9
+prefill_kept: 0
+prefill_edited: 1
+new: 15

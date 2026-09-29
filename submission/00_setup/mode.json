@@ -1,0 +1,12 @@
+{
+  "current_slice": "B3-dense",
+  "support_prefill": false,
+  "support_slice": "",
+  "slice": "B3-dense",
+  "prefill_box_ids": [
+    "adasind_145860.jpg:1"
+  ],
+  "degrade": [
+    "k12"
+  ]
+}

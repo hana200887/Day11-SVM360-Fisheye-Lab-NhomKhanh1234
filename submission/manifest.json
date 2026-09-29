@@ -1,0 +1,195 @@
+{
+  "files": [
+    {
+      "file": "00_setup/doctor.txt",
+      "lines": 4,
+      "sha256": "179c1db7a95e94cf6270a63b082c8b92c88f71a16ab63d519e83c9fb8fa3af6f"
+    },
+    {
+      "file": "00_setup/mode.json",
+      "lines": 12,
+      "sha256": "27ab8b7f7790a9edc6f0a7256b92f50bce6d6583a4071014c3e9a5854d49715e"
+    },
+    {
+      "file": "00_setup/sensor_context.md",
+      "lines": 5,
+      "sha256": "749b9edc1b24198db14a186d8bbe6d4b96a76d3557434afe2d516e5a74e74099"
+    },
+    {
+      "file": "parking/annotations.xml",
+      "lines": 97,
+      "sha256": "27d38f5a5d988a072523ad50f6aadc86c8580832d0219ccf71fd9d624c708c5e"
+    },
+    {
+      "file": "parking/observations.md",
+      "lines": 6,
+      "sha256": "3eb86f96d102c28dbbb96ba76b91776ec0dc27fbe4cbfea6cc9a29d8ca667c8e"
+    },
+    {
+      "file": "p1_calib/annotations.xml",
+      "lines": 280,
+      "sha256": "5e78d4603dbca5b377adb86e59d7ae4cfcf837e084f61ddda7344260eb99bbfd"
+    },
+    {
+      "file": "p1_calib/lock.txt",
+      "lines": 9,
+      "sha256": "6426baeee25525adef2906abaef5471793e41979acd6b98672cf7b3c247688a5",
+      "locked_at": "2026-09-29T18:38:17+07:00"
+    },
+    {
+      "file": "p1_calib/reference.txt",
+      "lines": 3,
+      "sha256": "4b75f6302206068068dfb4f8343a79f299cd1edd28fd21e6f7b85c1af51fbb75",
+      "lock_before_reveal": true
+    },
+    {
+      "file": "p1_calib/compare.md",
+      "lines": 21,
+      "sha256": "0d6f02a06b5f64b4893a73bceea4a7b8b48e952f50aa3c04d2290c45b0c30f8a"
+    },
+    {
+      "file": "p1_calib/compare.html",
+      "lines": 28,
+      "sha256": "20f4a02ff281dfa6f7a7f30ecb5c24cbd4d50efc8beaf115a444e45fe2cdfa9b"
+    },
+    {
+      "file": "r1_craft/annotations.xml",
+      "lines": 353,
+      "sha256": "812edd43ff8b59105070f156fcfa1e9a66eb499305136c6d9b508623b5f5aa03"
+    },
+    {
+      "file": "r1_craft/lock.txt",
+      "lines": 9,
+      "sha256": "a3c62df9c90f48fe0d190a21ac61680fe7863f9fd20eb6d7694fdd6253e5cfb5",
+      "locked_at": "2026-09-29T19:04:01+07:00"
+    },
+    {
+      "file": "r1_craft/selfqc.md",
+      "lines": 21,
+      "sha256": "6b66b46ea52073ec0903d3c223af0a04257472088560579130e4e3a1e7cfa919"
+    },
+    {
+      "file": "r1_craft/reference.txt",
+      "lines": 3,
+      "sha256": "ba19049d85de4bf0a23dc64af86961ec76c8ea15a88ac5b24a2827e9efb4544e",
+      "lock_before_reveal": true
+    },
+    {
+      "file": "r1_craft/compare.md",
+      "lines": 32,
+      "sha256": "431b1b122726784a588b58736c0ba15c8f90f55fe6f8f36dd908c3a7572de83d"
+    },
+    {
+      "file": "r1_craft/compare.html",
+      "lines": 84,
+      "sha256": "2326fa315d583fc8b86f1e8959f8bca2f8863f82d11f36873743f85b60c9c469"
+    },
+    {
+      "file": "r2_qa/qa_review.md",
+      "lines": 11,
+      "sha256": "0e6bf71a9b761f48fbb7ad843bc5aa4379920730381e300a35cb1609f751d05d"
+    },
+    {
+      "file": "r2_qa/qa_overlay.html",
+      "lines": 44,
+      "sha256": "7e35bfc9c0720f4aa9035012de21a49d5a8be6d4a6e6c5b5505b5edd72683347"
+    },
+    {
+      "file": "r3_diag/local_quality.md",
+      "lines": 49,
+      "sha256": "301fa6c76fa025bdd0647515ee95c1933eff7ecf9e533103f661aea2bd6533e8"
+    },
+    {
+      "file": "r3_diag/local_quality.json",
+      "lines": 365,
+      "sha256": "7d8d2e12ffd39ca8759f9198313b39f4d0081578d02d7ea4610aa7762aa811f7"
+    },
+    {
+      "file": "r3_diag/local_quality_conflicts.csv",
+      "lines": 20,
+      "sha256": "feeb9d0bcc7dc0cdf30324423a0e7bbed44defa1add6d64d1db8dc03371bb58e"
+    },
+    {
+      "file": "r3_diag/local_quality_confusion.csv",
+      "lines": 7,
+      "sha256": "15d654170b3cf36b6c68456ec822073f1097efc04da3b4584432e7546446f8a5"
+    },
+    {
+      "file": "r3_diag/model_compare.md",
+      "lines": 49,
+      "sha256": "daa9351fa46469ebb6790fde863efc6cc12ee6ca9cb4f48da53977613dcab1c4"
+    },
+    {
+      "file": "r3_diag/model_compare.html",
+      "lines": 122,
+      "sha256": "dcb4556591db310630272be566e53c74f047387dad961b7392636ac34416d313"
+    },
+    {
+      "file": "r3_diag/zone_table.md",
+      "lines": 14,
+      "sha256": "eb6323a922af65d149c8ef250ea357e254f36306f7113407d9581369fd02dbe6"
+    },
+    {
+      "file": "rework/annotations-v2.xml",
+      "lines": 352,
+      "sha256": "5ba33e33be1cc4e101fc11161e66ec8a50e18ae1c60b2e76e325ff55b0ea30c2"
+    },
+    {
+      "file": "rework/lock2.txt",
+      "lines": 29,
+      "sha256": "58fb03a0bc5958668457908830c54002ba3545f14d815061be469cb65dbbe0f9",
+      "locked_at": "2026-09-29T20:18:16+07:00"
+    },
+    {
+      "file": "rework/delta.md",
+      "lines": 23,
+      "sha256": "87fba5cd8fa37da971f999aab32a970b36d99d7f785a71462d2208c098ac77fc"
+    },
+    {
+      "file": "findings.csv",
+      "lines": 58,
+      "sha256": "6b150f85dcecb03571f4869c8faa81a6331d008ff844496eff74b04bb48fdb5a"
+    },
+    {
+      "file": "10_error_card.md",
+      "lines": 34,
+      "sha256": "1dcc2aa8d39bd75ba9868c712ae3f34e03e8d10bf10c61878095198c07cbfe67"
+    },
+    {
+      "file": "20_guideline_patch.md",
+      "lines": 7,
+      "sha256": "2c80af8fed2335b73784d8f9873b0c05c07cd39345c05624f4c35574c81460c5"
+    },
+    {
+      "file": "30_escalation_ticket.md",
+      "lines": 22,
+      "sha256": "ff91ed2314885275da522337fdae5379c3ebe907eba581ea6b00fc092a454d56"
+    },
+    {
+      "file": "40_decision_log.csv",
+      "lines": 7,
+      "sha256": "44516232b66b7fd64f77968e750b577eeb699063de3c87a635e69cd4ce76c6d9"
+    },
+    {
+      "file": "45_review_plan.md",
+      "lines": 16,
+      "sha256": "ff4dd245fb62aad45c9076609532c24238660f5753d24c33882a16e3b9ddf8d8"
+    },
+    {
+      "file": "45_sampling_plan.csv",
+      "lines": 9,
+      "sha256": "098410e41e43bf2924b641edb94912cffc6b0f23f51c4578036b471ab3efc032"
+    },
+    {
+      "file": "46_gold_set_plan.md",
+      "lines": 18,
+      "sha256": "9817ae42a2b2252d64ee14f6411f3bdb4764b5696817fe3f875a64bb8c5ba639"
+    },
+    {
+      "file": "50_exit_ticket.md",
+      "lines": 11,
+      "sha256": "2a98d7d7b3c82148a398befb06be57257193a236b0e65c86f6b7bf99e873e112"
+    }
+  ],
+  "failed_gates": []
+}

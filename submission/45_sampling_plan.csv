@@ -1,9 +1,9 @@
 camera_id,slice_type,frames,risk,rationale
-front,normal,,TODO,TODO
-front,hard,,TODO,TODO
-rear,normal,,TODO,TODO
-rear,hard,,TODO,TODO
-left,normal,,TODO,TODO
-left,hard,,TODO,TODO
-right,normal,,TODO,TODO
-right,hard,,TODO,TODO
+front,normal,20,medium,"Baseline ban ngày và đường thẳng để đo lỗi thường gặp; giữ đủ mẫu qua nhiều cảnh thay vì gom một đoạn video."
+front,hard,30,high,"Ưu tiên chói, mưa/đêm, xe lớn che khuất và vật cắt vùng seam phía trước; các ca này dễ làm sai box và free-space."
+rear,normal,20,medium,"Baseline lùi/đỗ ban ngày với vật thể tách biệt; cần đủ mẫu để đối chiếu với camera trước."
+rear,hard,30,high,"Chọn người đi bộ, vật gần đuôi xe, che khuất và ánh sáng yếu; kiểm nguy cơ bỏ sót ở vùng méo rìa."
+left,normal,20,medium,"Baseline vật thể bên trái ở khoảng cách và hướng đi thông thường."
+left,hard,30,high,"Lấy cua, vật cắt mép ảnh, che khuất một phần và chuyển tiếp seam trước-trái; tránh chỉ lấy frame dễ."
+right,normal,20,medium,"Baseline vật thể bên phải trong cảnh sáng, ít chồng lấn."
+right,hard,30,high,"Ưu tiên người/xe gần hông, vật cắt mép và seam trước-phải hoặc sau-phải; cần kiểm policy ghép đa camera."

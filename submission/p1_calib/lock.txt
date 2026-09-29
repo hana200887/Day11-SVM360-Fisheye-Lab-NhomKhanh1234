@@ -1,0 +1,9 @@
+round: calib
+slice: C0
+sha256: 5e78d4603dbca5b377adb86e59d7ae4cfcf837e084f61ddda7344260eb99bbfd
+code: 5E78-D460
+locked_at: 2026-09-29T18:38:17+07:00
+shapes: box=6, polygon=3
+prefill_kept: 0
+prefill_edited: 0
+new: 6

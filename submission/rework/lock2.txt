@@ -1,0 +1,29 @@
+round: rework
+slice: B3-dense
+sha256: 5ba33e33be1cc4e101fc11161e66ec8a50e18ae1c60b2e76e325ff55b0ea30c2
+code: 5BA3-3E33
+locked_at: 2026-09-29T20:18:16+07:00
+shapes: box=16, polygon=9
+prefill_kept: 16
+prefill_edited: 0
+new: 0
+history:
+  round: rework
+  slice: B3-dense
+  sha256: 6b7465cba89e3fe163e87e13b59be4871e0356793254862ac067d510b8f3395e
+  code: 6B74-65CB
+  locked_at: 2026-09-29T20:14:46+07:00
+  shapes: box=16, polygon=9
+  prefill_kept: 16
+  prefill_edited: 0
+  new: 0
+  history:
+    round: rework
+    slice: B3-dense
+    sha256: 53a4b6e7fc496d315cedb1c162f63d61fff8d79a846c0c81dd741d097777ef15
+    code: 53A4-B6E7
+    locked_at: 2026-09-29T19:57:37+07:00
+    shapes: box=16, polygon=9
+    prefill_kept: 0
+    prefill_edited: 1
+    new: 15
